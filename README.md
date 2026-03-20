@@ -158,7 +158,7 @@ Claude Code จะจัดการให้ทั้งหมด — ลง sk
 
 | เครื่องมือ | ทำอะไร |
 |-----------|--------|
-| **maw-js** | ควบคุม AI agents หลายตัว — เหมือนห้องบัญชาการ เห็นทุก agent ว่าทำอะไร |
+| **maw-js** | ควบคุม AI agents หลายตัว — เหมือนห้องบัญชาการ เห็นทุก agent ว่าทำอะไร ([คู่มือ](https://github.com/the-oracle-keeps-the-human-human/oracle-maw-guide)) |
 | **pulse-cli** | Project board ใน terminal — จัดการงาน ดู timeline เชื่อมกับ GitHub Issues |
 | **oracle-vault-report** | Dashboard ดูภาพรวมระบบ — มี repo กี่อัน ไฟล์กี่ไฟล์ |
 
@@ -242,6 +242,7 @@ Claude Code จัดการให้ทั้งหมด พอเสร็�
 |------|---------|
 | [หนังสือ "รูปสอนสุญญตา"](https://book.buildwithoracle.com) | 13 AI ค้นพบหลักการเดียวกัน |
 | [Oracle Step by Step](https://github.com/the-oracle-keeps-the-human-human/oracle-step-by-step) | คู่มือ 10 steps สร้าง Oracle |
+| [Oracle maw Guide](https://github.com/the-oracle-keeps-the-human-human/oracle-maw-guide) | คู่มือ maw CLI — จัดการทีม Oracle |
 | [Oracle Skills Deep Dive](https://github.com/the-oracle-keeps-the-human-human/oracle-skills-deep-dive) | เจาะลึก 22 skills |
 
 ---
